@@ -7,13 +7,13 @@
 
 ```
 说明：
-CalendarPainter：每个月份的数据包含上个月的几天，下个月的几天和当月的30天左右
-，一个月份页面的日期数量是35或42个，代码内部通过循环，得到每一块的位置、日期等元素，
-通过CalendarPainter接口提供出来，可以用于绘制不同的效果，日历代码中InnerPainter实现了
+CalendarPainter：每个月份的数据包含上个月的几天，下个月的几天和当月的30天左右，
+一个月份页面的日期数量是35或42个，代码内部通过循环，得到每一块的位置、日期等元素，
+通过CalendarPainter接口提供出来，可以用于绘制不同的效果，本库库代码中InnerPainter实现了
 CalendarPainter接口，是日历的默认实现模式
 
 CalendarAdapter：则是首先会获取一个CalendarItemView，每一个日期的位置上都有一个CalendarItemView，
-通过不用的日期，不同的条件，绑定不同数据，显示不同的效果
+通过不用的日期，不同的条件，绑定不同数据，显示不同的效果，demo中有相关实现代码
 
 ```
 
