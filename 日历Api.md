@@ -6,5 +6,8 @@
                 MULTIPLE-多选
 void setCheckMode(CheckModel checkModel);
 
+//多选个数和模式  多选个数，多选模式 FULL_CLEAR-超过清除所有
+                                   FULL_REMOVE_FIRST-超过清除第一个
+void setMultipleCount(int multipleCount, MultipleCountModel multipleCountModel);
 
 ```
