@@ -3,9 +3,10 @@
 
  * [月日历MonthCalendar、周日历WeekCalendar](#1.0)
 
- * 折叠日历
+ * [折叠日历](#2.0)
 
 
+<h2 id="1.0">月日历MonthCalendar、周日历WeekCalendar</h2>
 
 ```
 //设置选中模式  单选、多选
@@ -81,7 +82,8 @@ List<LocalDate> getCurrPagerCheckDateList();
 List<LocalDate> getCurrPagerDateList();
 ```
 
-## 折叠日历（Miui9Calendar、Miui10Calendar、EmuiCalendar）
+
+<h2 id="1.0">折叠日历（Miui9Calendar、Miui10Calendar、EmuiCalendar）</h2>
 
 ```
 //回到周状态 只能从月->周
