@@ -9,7 +9,7 @@
 <h2 id="1.0">月日历MonthCalendar、周日历WeekCalendar</h2>
 
 ```
-//设置选中模式  单选、多选
+//设置选中模式  单选、多选 
 void setCheckMode(CheckModel checkModel);
 
 //多选个数和模式  
