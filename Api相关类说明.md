@@ -1,10 +1,16 @@
 # Api相关类说明
- * ### [CheckModel](#CheckModel)
- * ### [MultipleCountModel](#MultipleCountModel)
- * ### [MultipleCountModel](#MultipleCountModel)
- * ### [MultipleCountModel](#MultipleCountModel)
+ * ### [CheckModel](#1)
+ * ### [MultipleCountModel](#2)
+ * ### [CalendarState](#3)
+ * ### [OnCalendarChangedListener](#4)
+ * ### [OnCalendarMultipleChangedListener](#5)
+ * ### [OnClickDisableDateListener](#6)
+ * ### [OnCalendarStateChangedListener](#7)
 
-<h2 id="CheckModel">CheckModel</h2>
+
+
+
+<h2 id="1">CheckModel</h2>
 
 ```
     /**
@@ -23,7 +29,7 @@
     MULTIPLE
 ```
 
-<h2 id="MultipleCountModel">MultipleCountModel </h2>
+<h2 id="2">MultipleCountModel </h2>
 
 ```
    /**
@@ -37,19 +43,80 @@
     FULL_REMOVE_FIRST
 ```
 
-<h2 id="CheckModel">CheckModel</h2>
+<h2 id="3">CalendarState </h2>
+
+```
+    /**
+     * 折叠日历周状态
+     */
+    WEEK(100),
+
+    /**
+     * 折叠日历月状态
+     */
+    MONTH(101),
+
+    /**
+     * 折叠日历月拉伸状态
+     */
+    MONTH_STRETCH(102);
+```
+
+<h2 id="4">OnCalendarChangedListener</h2>
+
+```
+ 
+    /**
+     * 单选模式 日历变化回调，月日历、周日历、折叠日历（NCalendar）都用这一个回调
+     *
+     * @param baseCalendar       日历对象，MonthCalendar和WeekCalendar
+     * @param year               日历当前页面中间日期->年
+     * @param month              日历当前页面中间日期->月
+     * @param localDate          日历当前页面选中日期，有选中则返回选中日期，无选中则返回null
+     * @param dateChangeBehavior 日历变化行为 参照 DateChangeBehavior
+     */
+    void onCalendarChange(BaseCalendar baseCalendar, int year, int month, LocalDate localDate, DateChangeBehavior dateChangeBehavior);
+
+```
+<h2 id="5">OnCalendarMultipleChangedListener</h2>
+
+```
+  /**
+     * 多选模式 日历变化回调，月日历、周日历、折叠日历（miui9，miui10，emui）都用这一个回调
+     *
+     * @param baseCalendar         日历对象，MonthCalendar和WeekCalendar
+     * @param year                 日历当前页面中间日期->年
+     * @param month                日历当前页面中间日期->月
+     * @param currPagerCheckedList 当前页面选中的日期集合，无选中则为空集合
+     * @param totalCheckedList     日历总共的选中集合，无选中则为空集合
+     * @param dateChangeBehavior   日历变化行为 参照 DateChangeBehavior
+     */
+    void onCalendarChange(BaseCalendar baseCalendar, int year, int month, List<LocalDate> currPagerCheckedList, List<LocalDate> totalCheckedList, DateChangeBehavior dateChangeBehavior);
 
 ```
 
-```
 
-<h2 id="CheckModel">CheckModel</h2>
-
-```
+<h2 id="6">OnClickDisableDateListener</h2>
 
 ```
-<h2 id="CheckModel">CheckModel</h2>
-
+   /**
+     * 点击不可用的日期对调 ，和日历设置区间方法（setDateInterval）对应
+     * 日历内部处理了点击 Toast ，也可以通过自定义属性设置 Toast 内容
+     * 设置了这个监听方法则内部的 Toast 不可用了
+     * @param localDate
+     */
+    void onClickDisableDate(LocalDate localDate);
 ```
 
+
+
+<h2 id="7">OnCalendarStateChangedListener</h2>
+
 ```
+    /**
+     * 折叠日历（miui9，miui10，emui）月周切换时的回调
+     * @param calendarState 日历状态 ，参考 CalendarState
+     */
+    void onCalendarStateChange(CalendarState calendarState);
+```
+
