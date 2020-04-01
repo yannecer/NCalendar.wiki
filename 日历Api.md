@@ -1,9 +1,8 @@
-日历Api，折叠日历拥有月日历和周日历的除背景之外的全部Api，<br/>折叠日历中提供了设置月日利和周日历的Api
+> 日历Api，折叠日历拥有月日历和周日历的除背景之外的全部Api，<br/>折叠日历中提供了设置月日利和周日历的Api
 
 
- * [月日历MonthCalendar、周日历WeekCalendar](#1.0)
-
- * [折叠日历](#2.0)
+ * ### [月日历、周日历 Api](#1.0)
+ * ### [折叠日历 Api](#2.0)
 
 
 <h2 id="1.0">月日历MonthCalendar、周日历WeekCalendar</h2>
@@ -83,7 +82,7 @@ List<LocalDate> getCurrPagerDateList();
 ```
 
 
-<h2 id="1.0">折叠日历（Miui9Calendar、Miui10Calendar、EmuiCalendar）</h2>
+<h2 id="2.0">折叠日历（Miui9Calendar、Miui10Calendar、EmuiCalendar）</h2>
 
 ```
 //回到周状态 只能从月->周
