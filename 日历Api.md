@@ -73,3 +73,37 @@ List<LocalDate> getCurrPagerCheckDateList();
 //获取当前页面的日期集合 如果是月周折叠日历 周状态下获取的是一周的数据，月状态下获取的一月的数据
 List<LocalDate> getCurrPagerDateList();
 ```
+
+## 折叠日历（Miui9Calendar、Miui10Calendar、EmuiCalendar）
+
+```
+//回到周状态 只能从月->周
+void toWeek();
+
+//回到月状态 可以从周回到月或者从拉伸回到周
+void toMonth();
+
+//回到拉伸状态 只能从月->拉伸
+void toStretch();
+
+//设置是否滑动到周位置固定
+void setWeekHoldEnable(boolean isWeekHoldEnable);
+
+//设置月状态下 是否可以下拉拉伸
+void setStretchCalendarEnable(boolean isMonthStretchEnable);
+
+// 日历月周状态变化回调
+void setOnCalendarStateChangedListener(OnCalendarStateChangedListener onCalendarStateChangedListener);
+
+//日历 月 周 拉伸 状态滑动监听
+void setOnCalendarScrollingListener(OnCalendarScrollingListener onCalendarScrollingListener);
+
+//设置日历状态
+setCalendarState(CalendarState calendarState);
+
+//月周折叠日历设置月日历背景
+void setMonthCalendarBackground(CalendarBackground calendarBackground);
+
+//月周折叠日历设置周日历背景
+void setWeekCalendarBackground(CalendarBackground calendarBackground);
+```
