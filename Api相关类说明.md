@@ -1,6 +1,8 @@
 # Api相关类说明
  * ### [CheckModel](#CheckModel)
- * ### [折叠日历 Api](#2.0)
+ * ### [MultipleCountModel](#MultipleCountModel)
+ * ### [MultipleCountModel](#MultipleCountModel)
+ * ### [MultipleCountModel](#MultipleCountModel)
 
 <h2 id="CheckModel">CheckModel</h2>
 
@@ -21,10 +23,18 @@
     MULTIPLE
 ```
 
-<h2 id="CheckModel">CheckModel</h2>
+<h2 id="MultipleCountModel">MultipleCountModel </h2>
 
 ```
+   /**
+     * 超过数量清除所有
+     */
+    FULL_CLEAR,
 
+    /**
+     * 超过数量清除第一个
+     */
+    FULL_REMOVE_FIRST
 ```
 
 <h2 id="CheckModel">CheckModel</h2>
