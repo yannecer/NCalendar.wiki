@@ -1,12 +1,12 @@
 # Api相关类说明
- * ### [CheckModel](#1)
- * ### [MultipleCountModel](#2)
- * ### [DateChangeBehavior](#8)
- * ### [CalendarState](#3)
- * ### [OnCalendarChangedListener](#4)
- * ### [OnCalendarMultipleChangedListener](#5)
- * ### [OnClickDisableDateListener](#6)
- * ### [OnCalendarStateChangedListener](#7)
+ * ### [CheckModel 日历选中模式](#1)
+ * ### [MultipleCountModel 日历多选模式的个数Model](#2)
+ * ### [DateChangeBehavior 日历选中日期变化的行为参数](#8)
+ * ### [CalendarState 折叠日历的月、周状态](#3)
+ * ### [OnCalendarChangedListener 日历单选模式日期变化回调](#4)
+ * ### [OnCalendarMultipleChangedListener 日历多选模式日期变化回调](#5)
+ * ### [OnClickDisableDateListener 日历点击不可用日期回调](#6)
+ * ### [OnCalendarStateChangedListener 折叠日历月周状态变化回调](#7)
 
 
 
