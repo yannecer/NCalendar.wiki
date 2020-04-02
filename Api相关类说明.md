@@ -1,6 +1,7 @@
 # Api相关类说明
  * ### [CheckModel](#1)
  * ### [MultipleCountModel](#2)
+ * ### [DateChangeBehavior](#8)
  * ### [CalendarState](#3)
  * ### [OnCalendarChangedListener](#4)
  * ### [OnCalendarMultipleChangedListener](#5)
@@ -42,6 +43,37 @@
      */
     FULL_REMOVE_FIRST
 ```
+
+<h2 id="8">DateChangeBehavior</h2>
+
+```
+   
+    /**
+     * 初始化时日期
+     */
+    INITIALIZE,
+
+    /**
+     * 点击 引起日期变化
+     */
+    CLICK,
+
+    /**
+     * 手势翻页和上一页、下一页  引起日期变化
+     */
+    PAGE,
+
+    /**
+     * 点击上月、下月翻页选中  引起日期变化
+     */
+    CLICK_PAGE,
+
+    /**
+     * API跳转  引起日期变化
+     */
+    API
+```
+
 
 <h2 id="3">CalendarState </h2>
 
