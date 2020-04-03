@@ -3,6 +3,7 @@
  * ### [MultipleCountModel 日历多选模式的个数Model](#2)
  * ### [DateChangeBehavior 日历选中日期变化的行为参数](#8)
  * ### [CalendarState 折叠日历的月、周状态](#3)
+ * ### [CalendarDate 日历中的综合日期](#9)
  * ### [OnCalendarChangedListener 日历单选模式日期变化回调](#4)
  * ### [OnCalendarMultipleChangedListener 日历多选模式日期变化回调](#5)
  * ### [OnClickDisableDateListener 日历点击不可用日期回调](#6)
@@ -92,6 +93,41 @@
      * 折叠日历月拉伸状态
      */
     MONTH_STRETCH(102);
+```
+
+
+<h2 id="9">日历中的综合日期 </h2>
+
+```
+   CalendarDate 日历中存放日期各种参数的类，包含公历、农历、节气、节日、属相、天干地支等
+
+    public LocalDate localDate;//公历日期
+    public Lunar lunar;//农历
+    public String solarHoliday;//公历节日
+    public String lunarHoliday;//农历节日
+    public String solarTerm;//节气
+   
+其中Lunar为农历信息的对象
+
+
+    public boolean isLeap;//是否闰年
+    public int lunarDay;//农历天
+    public int lunarMonth;//农历月
+    public int lunarYear;//农历年
+    public int leapMonth;//闰月
+
+    public String lunarOnDrawStr;//农历位置需要绘制的文字
+    public String lunarDayStr;//农历天 描述 廿二等
+    public String lunarMonthStr;//农历月 描述
+    public String lunarYearStr;//农历年 描述
+    public String animals;//生肖
+    public String chineseEra;//天干地支
+
+
+
+CalendarDate对象通过 CalendarUtil 获取
+
+CalendarDate calendarDate = CalendarUtil.getCalendarDate(LocalDate localDate);
 ```
 
 <h2 id="4">OnCalendarChangedListener</h2>
