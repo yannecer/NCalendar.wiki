@@ -132,6 +132,7 @@ CalendarDate calendarDate = CalendarUtil.getCalendarDate(LocalDate localDate);
 ```
 
 <h2 id="10">日历背景 </h2>
+
 ```
     /**
      * 月日历和周日历的背景，背景用 Drawable 实现
@@ -145,12 +146,13 @@ CalendarDate calendarDate = CalendarUtil.getCalendarDate(LocalDate localDate);
 
 
 此接口返回一个Drawable，可以用drawable资源文件，也可以实现Drawable绘制，用过Api设置给日历就可以了
+
 ```
 
 <h2 id="4">OnCalendarChangedListener</h2>
 
 ```
- 
+
     /**
      * 单选模式 日历变化回调，月日历、周日历、折叠日历（NCalendar）都用这一个回调
      *
@@ -160,7 +162,7 @@ CalendarDate calendarDate = CalendarUtil.getCalendarDate(LocalDate localDate);
      * @param localDate          日历当前页面选中日期，有选中则返回选中日期，无选中则返回null
      * @param dateChangeBehavior 日历变化行为 参照 DateChangeBehavior
      */
-    void onCalendarChange(BaseCalendar baseCalendar, int year, int month, LocalDate localDate, DateChangeBehavior dateChangeBehavior);
+    void onCalendarChange(BaseCalendar baseCalendar, int year, int month, LocalDate localDate, DateChangeBehavior dateChangeBehavior)
 
 ```
 <h2 id="5">OnCalendarMultipleChangedListener</h2>
