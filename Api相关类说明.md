@@ -4,6 +4,7 @@
  * ### [DateChangeBehavior 日历选中日期变化的行为参数](#8)
  * ### [CalendarState 折叠日历的月、周状态](#3)
  * ### [CalendarDate 日历中的综合日期](#9)
+ * ### [CalendarBackground 日历背景](#10)
  * ### [OnCalendarChangedListener 日历单选模式日期变化回调](#4)
  * ### [OnCalendarMultipleChangedListener 日历多选模式日期变化回调](#5)
  * ### [OnClickDisableDateListener 日历点击不可用日期回调](#6)
@@ -128,6 +129,22 @@
 CalendarDate对象通过 CalendarUtil 获取
 
 CalendarDate calendarDate = CalendarUtil.getCalendarDate(LocalDate localDate);
+```
+
+<h2 id="10">日历背景 </h2>
+```
+    /**
+     * 月日历和周日历的背景，背景用 Drawable 实现
+     *
+     * @param localDate       当前页面 中心点的日期
+     * @param currentDistance 月周折叠日历中当前滑动的距离
+     * @param totalDistance   月周折叠日历中可滑动的总距离
+     * @return 返回日历背景Drawable
+     */
+    Drawable getBackgroundDrawable(LocalDate localDate, int currentDistance, int totalDistance);
+
+
+此接口返回一个Drawable，可以用drawable资源文件，也可以实现Drawable绘制，用过Api设置给日历就可以了
 ```
 
 <h2 id="4">OnCalendarChangedListener</h2>
