@@ -1,1 +1,1 @@
-NCalendar最新版本为5.0.0，已切换 AndroidX ，如果需要Support版本 可以下载代码本地依赖，修改包名
+NCalendar最新版本为6.0.0，已切换 AndroidX ，如果需要Support版本 可以下载代码本地依赖，修改包名，NCalendar库使用Kotlin编写
