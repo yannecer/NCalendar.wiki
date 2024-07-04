@@ -4,7 +4,6 @@
 综合而言，实现CalendarPainter接口的效率比较高
 
  * ### [CalendarPainter接口](#1.0)
- * ### [CalendarAdapter抽象类](#2.0)
 
 ```
 自定义说明：
